@@ -27,6 +27,10 @@ The SDK's permissions merge into your app, so the Play Console asks about them a
 
 For the Play Console's **Data safety** form: the SDK collects the person's **physical activity** (motion-sensor recordings of their walking) and the phone's model and Android version, linked to the participant, and sends them to Kinetikos over an encrypted connection. Nothing is used for advertising or shared with anyone else. The person can withdraw consent in your app, and data on the phone is deleted when they're revoked, when someone else signs in, or after 90 days.
 
+## Crash reports
+
+The SDK's internal classes have short, meaningless names (`com.kinetikoshealth.tracKer.sdk.internal.b3`). Your app needs no R8 rules for it: they come with the SDK. If a crash report shows `com.kinetikoshealth.tracKer` lines, send it to Kinetikos with the SDK version (`Tracker.sdkVersion`), and we'll read it. If your app is minified, retrace it with your own `mapping.txt` first.
+
 ## Before you release
 
 - [ ] Server: client credentials kept server-side; invite; participant-token endpoint for your app; revoke ([Your backend](backend.md)).

@@ -30,13 +30,13 @@ These merge into your manifest when you add the dependency:
 |---|---|
 | `ACTIVITY_RECOGNITION` | The "Physical activity" permission: Android tells the SDK when walking starts and stops. Required. |
 | `POST_NOTIFICATIONS` | Android 13 and later: shows the recording notice. Optional: tracking works without it, invisibly. |
-| A foreground service (`health`, or `dataSync` where `health` isn't available) with `FOREGROUND_SERVICE*` | Keeps recording while the screen is off. It shows a notice with **your app's icon**; tapping it opens your app. |
+| A foreground service (`health`, or `dataSync` where `health` isn't available) with `FOREGROUND_SERVICE*` | Keeps recording while the screen is off. It shows a notice titled with **your app's name**; tapping it opens your app. |
 | `SCHEDULE_EXACT_ALARM`, `RECEIVE_BOOT_COMPLETED`, `WAKE_LOCK` | Keeps background tracking armed over long idle periods and after a reboot. |
 | `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Lets your app offer the battery-optimisation exemption, which helps on strict phones. The SDK never asks for it by itself. |
 | `INTERNET`, `ACCESS_NETWORK_STATE` | Uploads, and knowing when they can go. |
 | A transparent activity | Shows the system permission prompts for `requestPermissions()`. It's the SDK's only screen. |
 
-The recording notice reads "Tracker", with "Tracking (idle)", "Recording walk" or "6-minute walk test" below it. See [Testing and going live](going-live.md#google-play) for what the Play Console asks about these permissions.
+The recording notice shows your app's name, with "Tracking (idle)", "Recording walk" or "6-minute walk test" below it. Its status-bar icon is the SDK's walking figure: to use your own, add a white-on-transparent vector drawable named `ic_tracker_notification` to your app, which replaces the SDK's. See [Testing and going live](going-live.md#google-play) for what the Play Console asks about these permissions.
 
 ## The token provider
 

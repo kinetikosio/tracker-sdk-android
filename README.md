@@ -2,7 +2,7 @@
 
 Add walking tracking and the 6-minute walk test to your Android app. The SDK records in the background, sends the recordings to Kinetikos, and works with **your** login: your users never see a Kinetikos screen.
 
-> **Pre-release.** The latest version is **1.0.0-beta.7**. Everything below works today.
+> **Pre-release.** The latest version is **1.0.0-beta.8**. Everything below works today.
 
 ## How it works
 
@@ -41,7 +41,7 @@ In your app module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.kinetikoshealth:tracker-sdk:1.0.0-beta.7")
+    implementation("com.kinetikoshealth:tracker-sdk:1.0.0-beta.8")
 }
 ```
 

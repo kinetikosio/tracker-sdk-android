@@ -665,7 +665,7 @@ fun TrackerConsentScreen(
                 )
             }
 
-            Text("Motion & Fitness", fontSize = 26.sp, fontWeight = FontWeight.Medium, color = Color.White)
+            Text("Physical activity", fontSize = 26.sp, fontWeight = FontWeight.Medium, color = Color.White)
 
             document.text.split("\n\n").forEach { paragraph ->
                 Text(
