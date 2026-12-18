@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.kinetikoshealth",
+    "module": "tracker-sdk",
+    "version": "1.0.0-beta.8",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "distVariantDistApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tracker-sdk-1.0.0-beta.8.aar",
+          "url": "tracker-sdk-1.0.0-beta.8.aar",
+          "size": 319789,
+          "sha512": "7517ae59c3611d7918d2783b998cee2c3eeb227f677b2b8b343c4032907306309e89eee18673961de44522d9a33df9c24e0c45a62b07b9eff5e568911452ba8d",
+          "sha256": "12407806d0c845cc3524d2359d91a73748bd43af4e9ad425f70e486f89446687",
+          "sha1": "e3df8b75a1a4bd42461a863a16203d2172d4ce7e",
+          "md5": "b17ca1b8f0223b4b32801cbd18bc1643"
+        }
+      ]
+    },
+    {
+      "name": "distVariantDistRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.02.01"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.runtime",
+          "module": "runtime"
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.10.1"
+          }
+        },
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-location",
+          "version": {
+            "requires": "21.3.0"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.10.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.2.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "tracker-sdk-1.0.0-beta.8.aar",
+          "url": "tracker-sdk-1.0.0-beta.8.aar",
+          "size": 319789,
+          "sha512": "7517ae59c3611d7918d2783b998cee2c3eeb227f677b2b8b343c4032907306309e89eee18673961de44522d9a33df9c24e0c45a62b07b9eff5e568911452ba8d",
+          "sha256": "12407806d0c845cc3524d2359d91a73748bd43af4e9ad425f70e486f89446687",
+          "sha1": "e3df8b75a1a4bd42461a863a16203d2172d4ce7e",
+          "md5": "b17ca1b8f0223b4b32801cbd18bc1643"
+        }
+      ]
+    }
+  ]
+}
